@@ -1,0 +1,42 @@
+﻿@model Personalisatie_etentje.Models.DinerOption
+
+<h2>Personaliseer jouw ervaring bij @Model.CuisineType</h2>
+
+<form asp-controller="Reservation" asp-action="AddToOverview" method="post">
+
+    <input type="hidden" asp-for="Id" />
+    <input type="hidden" asp-for="CuisineType" />
+    <input type="hidden" asp-for="Price" />
+
+    <label>Aantal personen</label>
+    <input asp-for="NumberOfPeople" type="number" class="form-control" min="1" required />
+
+    <label>Waar wil je zitten?</label>
+    <select asp-for="Location" class="form-control" required>
+        <option value="Binnen">Binnen</option>
+        <option value="Buiten">Buiten</option>
+        <option value="Terras">Terras</option>
+    </select>
+
+    <label>Voorkeuren</label>
+    <select asp-for="Preferences" class="form-control" required>
+        <option value="Geen voorkeur">Geen voorkeur</option>
+        <option value="Vegetarisch">Vegetarisch</option>
+        <option value="Vegan">Vegan</option>
+        <option value="Halal">Halal</option>
+    </select>
+
+    <label>Kies een datum</label>
+    <input asp-for="Date" type="date" class="form-control" required />
+
+    <label>Kies een tijd</label>
+    <input asp-for="Time" type="time" class="form-control" required />
+
+    <label>Naam reservering</label>
+    <input asp-for="FullName" type="text" class="form-control" required />
+
+    <label>Telefoonnummer</label>
+    <input asp-for="PhoneNumber" type="tel" class="form-control" required />
+
+    <button type="submit" class="btn btn-success mt-3">Bevestig reservering</button>
+</form>

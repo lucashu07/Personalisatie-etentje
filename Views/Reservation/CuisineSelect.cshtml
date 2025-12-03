@@ -1,0 +1,75 @@
+﻿@model Personalisatie_etentje.Models.DinerOption
+@{
+    ViewData["Title"] = "Kies een keuken";
+}
+
+<link rel="stylesheet" href="~/css/Cuisineselect.css" />
+
+<div class="text-center">
+    <h1>Kies een type keuken 🍽️</h1>
+</div>
+
+<div class="product-row">
+
+    <!-- Restaurant 1 -->
+    <div class="product-card">
+        <h5>Restaurant 1</h5>
+        <p>Categorie: Mediterraans</p>
+        <p>Gemiddelde prijs p.p: €27,50</p>
+        <form asp-controller="Reservation" asp-action="CustomizeDiner" method="post">
+            <input type="hidden" name="Id" value="@Guid.NewGuid()" />
+            <input type="hidden" name="CuisineType" value="Mediterraans" />
+            <input type="hidden" name="Price" value="27.50" />
+            <button type="submit" class="btn btn-primary">Kies Restaurant</button>
+        </form>
+    </div>
+
+    <div class="product-card">
+        <h5>Restaurant 2</h5>
+        <p>Categorie: Chinees</p>
+        <p>Gemiddelde prijs p.p: €25,00</p>
+        <form asp-controller="Reservation" asp-action="CustomizeDiner" method="post">
+            <input type="hidden" name="Id" value="@Guid.NewGuid()" />
+            <input type="hidden" name="CuisineType" value="Chinees" />
+            <input type="hidden" name="Price" value="25.00" />
+            <button type="submit" class="btn btn-primary">Kies Restaurant</button>
+        </form>
+    </div>
+
+    <div class="product-card">
+        <h5>Restaurant 3</h5>
+        <p>Categorie: Japans</p>
+        <p>Gemiddelde prijs p.p: €30,00</p>
+        <form asp-controller="Reservation" asp-action="CustomizeDiner" method="post">
+            <input type="hidden" name="Id" value="@Guid.NewGuid()" />
+            <input type="hidden" name="CuisineType" value="Japans" />
+            <input type="hidden" name="Price" value="30.00" />
+            <button type="submit" class="btn btn-primary">Kies Restaurant</button>
+        </form>
+    </div>
+
+    <div class="product-card">
+        <h5>Restaurant 4</h5>
+        <p>Categorie: Buffet</p>
+        <p>Gemiddelde prijs p.p: €22,00</p>
+        <form asp-controller="Reservation" asp-action="CustomizeDiner" method="post">
+            <input type="hidden" name="Id" value="@Guid.NewGuid()" />
+            <input type="hidden" name="CuisineType" value="Buffet" />
+            <input type="hidden" name="Price" value="22.00" />
+            <button type="submit" class="btn btn-primary">Kies Restaurant</button>
+        </form>
+    </div>
+
+    <div class="product-card">
+        <h5>Restaurant 5</h5>
+        <p>Categorie: Italiaans</p>
+        <p>Gemiddelde prijs p.p: €28,00</p>
+        <form asp-controller="Reservation" asp-action="CustomizeDiner" method="post">
+            <input type="hidden" name="Id" value="@Guid.NewGuid()" />
+            <input type="hidden" name="CuisineType" value="Italiaans" />
+            <input type="hidden" name="Price" value="28.00" />
+            <button type="submit" class="btn btn-primary">Kies Restaurant</button>
+        </form>
+    </div>
+
+</div>

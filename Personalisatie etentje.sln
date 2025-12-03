@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Personalisatie etentje", "Personalisatie etentje.csproj", "{89CA5788-4202-4927-9D2B-A7777B13A054}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{89CA5788-4202-4927-9D2B-A7777B13A054}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89CA5788-4202-4927-9D2B-A7777B13A054}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89CA5788-4202-4927-9D2B-A7777B13A054}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89CA5788-4202-4927-9D2B-A7777B13A054}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {334AEC80-8F64-4CCE-A18C-7E54E0C34C7B}
+	EndGlobalSection
+EndGlobal
